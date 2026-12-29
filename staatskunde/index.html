@@ -22,7 +22,7 @@ button{width:100%;font:inherit;font-weight:700;border:0;border-radius:12px;paddi
 .gate .err{color:var(--bad);margin:0;min-height:1.4em}
 body.locked .wrap{display:none}
 </style></head><body>
-<div class="gate"><form class="card" id="f"><h1 style="margin:0">Ismerd meg Svájcot!</h1>
+<div class="gate"><form class="card" id="f"><h1 style="margin:0">Ismerd meg Svájcot!<span lang="de" style="display:block;font-size:.8em;color:var(--acc)">Die Schweiz verstehen</span></h1>
 <p>Írd be a belépőkódot, amelyet a vásárlás után e-mailben kaptál.<br><small>Bitte gib den Zugangscode aus der E-Mail ein.</small></p>
 <input id="i" aria-label="Belépőkód / Zugangscode" autocomplete="off" autocapitalize="characters" spellcheck="false"><p class="err" id="e" role="alert"></p>
 <button id="b">Megnyitom · Öffnen</button></form></div>
@@ -33,6 +33,7 @@ async function go(t,quiet){t=t.toUpperCase().replace(/[^A-Z0-9]/g,"");if(!t)retu
  try{var m=await crypto.subtle.importKey("raw",new TextEncoder().encode(t),"PBKDF2",false,["deriveKey"]);
  var k=await crypto.subtle.deriveKey({name:"PBKDF2",salt:u(S),iterations:600000,hash:"SHA-256"},m,{name:"AES-GCM",length:256},false,["decrypt"]);
  var d=u(P),h=new TextDecoder().decode(await crypto.subtle.decrypt({name:"AES-GCM",iv:d.slice(0,12)},k,d.slice(12)));
+ h=h.replace("<h1>Ismerd meg Svájcot!</h1>",'<h1>Ismerd meg Svájcot!<span lang="de" style="display:block;font-size:.8em;font-weight:600;color:var(--acc)">Die Schweiz verstehen</span></h1>').replace('Staatskunde németül és magyarul · külön kérdésekkel St. Gallen kantonról</p>','Staatskunde németül és magyarul · külön kérdésekkel St. Gallen kantonról<span lang="de" style="display:block">Staatskunde auf Deutsch und Ungarisch · mit Fragen zum Kanton St. Gallen</span></p>');
  try{localStorage.setItem(K,t)}catch(x){} window.__K=k;history.replaceState(null,"",location.pathname);document.open();document.write(h);document.close();return}
  catch(x){$("b").disabled=false;$("e").textContent="Ez a kód nem jó. Ellenőrizd az e-mailben. · Code ungültig."}}
 $("f").onsubmit=function(e){e.preventDefault();go($("i").value)};
