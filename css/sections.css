@@ -330,3 +330,29 @@
   font-family: var(--font-body);
   font-size: 1.25rem;
 }
+
+.kurs-card {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+.kurs-card img {
+  width: 100%;
+  height: auto;
+  aspect-ratio: 1;
+  margin-bottom: 1.4rem;
+  border-radius: 14px;
+  object-fit: cover;
+}
+
+.kurs-card .kurs-info {
+  margin: 0.35rem 0 0.7rem;
+  color: var(--color-accent);
+  font-weight: 700;
+}
+
+.kurs-card .actions {
+  margin-top: auto;
+  padding-top: 1.2rem;
+}
