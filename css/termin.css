@@ -72,3 +72,8 @@
 .termin-breit {
   grid-column: 1 / -1;
 }
+
+.termin-intro {
+  max-width: 70ch;
+  margin-bottom: 1.4rem;
+}
