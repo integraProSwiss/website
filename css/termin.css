@@ -68,3 +68,7 @@
 .termin-card .termin-aktionen .btn {
   margin-top: 0;
 }
+
+.termin-breit {
+  grid-column: 1 / -1;
+}
