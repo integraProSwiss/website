@@ -76,11 +76,39 @@
             Alle Gespräche finden online über Microsoft Teams statt. Sie brauchen dafür kein
             eigenes Teams-Konto.
           </p>
-          <div class="grid grid-2 termin-grid">
+          <div class="actions">
+            <a class="btn btn-secondary" href="#unternehmen">Für Unternehmen</a>
+            <a class="btn btn-secondary" href="#privatpersonen">Für Privatpersonen</a>
+            <a class="btn btn-secondary" href="#dolmetschen">Dolmetschen</a>
+          </div>
+          <section class="termin-gruppe" id="unternehmen" aria-labelledby="unternehmen-titel">
+            <h2 class="termin-titel" id="unternehmen-titel">Für Unternehmen</h2>
+            <div class="grid">
+            <article class="service-card termin-card">
+              <p class="termin-dauer">30 Minuten</p>
+              <h3>Erstgespräch für Unternehmen</h3>
+              <p class="termin-fuer">Fachkräfte und Integration im Betrieb</p>
+              <p>Sie beschäftigen Mitarbeitende aus dem Ausland oder möchten neue Mitarbeitende gut integrieren? Wir besprechen Ihre Situation und Ihren Bedarf. Unverbindlich.</p>
+              <a
+                class="btn btn-primary"
+                href="https://bookings.cloud.microsoft/bookwithme/user/1347409f118943738ca2ff3946399735@integra-pro-swiss.ch?anonymous&amp;ep=plink"
+                target="_blank"
+                rel="noopener noreferrer"
+                referrerpolicy="no-referrer"
+                aria-label="Termin wählen: Erstgespräch für Unternehmen"
+              >
+                Termin wählen
+              </a>
+            </article>
+            </div>
+          </section>
+          <section class="termin-gruppe" id="privatpersonen" aria-labelledby="privatpersonen-titel">
+            <h2 class="termin-titel" id="privatpersonen-titel">Für Privatpersonen</h2>
+            <div class="grid grid-2">
             <article class="service-card termin-card">
               <p class="termin-dauer">15 Minuten</p>
-              <h2>Kennenlerngespräch</h2>
-              <p class="termin-fuer">Für Privatpersonen und Unternehmen</p>
+              <h3>Kennenlerngespräch</h3>
+              <p class="termin-fuer">Zum ersten Kennenlernen</p>
               <p>Wir lernen uns kurz kennen. Sie schildern mir Ihr Anliegen, und wir klären, ob und wie ich Sie unterstützen kann. Unverbindlich.</p>
               <a
                 class="btn btn-primary"
@@ -94,24 +122,8 @@
               </a>
             </article>
             <article class="service-card termin-card">
-              <p class="termin-dauer">30 Minuten</p>
-              <h2>Erstgespräch für Unternehmen</h2>
-              <p class="termin-fuer">Für Arbeitgeber</p>
-              <p>Sie beschäftigen Mitarbeitende aus dem Ausland oder möchten neue Mitarbeitende gut integrieren? Wir besprechen Ihre Situation und Ihren Bedarf. Unverbindlich.</p>
-              <a
-                class="btn btn-primary"
-                href="https://bookings.cloud.microsoft/bookwithme/user/1347409f118943738ca2ff3946399735@integra-pro-swiss.ch?anonymous&amp;ep=plink"
-                target="_blank"
-                rel="noopener noreferrer"
-                referrerpolicy="no-referrer"
-                aria-label="Termin wählen: Erstgespräch für Unternehmen"
-              >
-                Termin wählen
-              </a>
-            </article>
-            <article class="service-card termin-card">
               <p class="termin-dauer">60 Minuten</p>
-              <h2>Mentoring-Gespräch</h2>
+              <h3>Mentoring-Gespräch</h3>
               <p class="termin-fuer">Beruf und Integration</p>
               <p>Wir arbeiten vertieft an Ihrer Situation im Beruf oder bei der Integration in den Arbeitsalltag und legen die nächsten Schritte fest.</p>
               <a
@@ -125,9 +137,14 @@
                 Termin wählen
               </a>
             </article>
+            </div>
+          </section>
+          <section class="termin-gruppe" id="dolmetschen" aria-labelledby="dolmetschen-titel">
+            <h2 class="termin-titel" id="dolmetschen-titel">Für Institutionen, Unternehmen und Privatpersonen</h2>
+            <div class="grid">
             <article class="service-card termin-card">
               <p class="termin-dauer">60 Minuten</p>
-              <h2>Interkulturelles Dolmetschen</h2>
+              <h3>Interkulturelles Dolmetschen</h3>
               <p class="termin-fuer">Ungarisch – Deutsch, online</p>
               <p>Als Dolmetscherin mit Zertifikat INTERPRET unterstütze ich Sie sprachlich und kulturell: klar, respektvoll und verständlich.</p>
               <a
@@ -141,7 +158,8 @@
                 Termin wählen
               </a>
             </article>
-          </div>
+            </div>
+          </section>
           <p class="termin-hinweis">
             Die Buchung erfolgt über Microsoft Bookings. Ihre Angaben verwende ich für die
             Durchführung des Termins. Bitte geben Sie keine vertraulichen Daten ein. Mehr dazu in der
