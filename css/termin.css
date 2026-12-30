@@ -59,3 +59,12 @@
   color: var(--color-primary);
   text-decoration: underline;
 }
+
+.termin-card .termin-aktionen {
+  width: 100%;
+  margin-top: auto;
+}
+
+.termin-card .termin-aktionen .btn {
+  margin-top: 0;
+}
