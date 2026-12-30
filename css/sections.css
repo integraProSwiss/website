@@ -363,3 +363,25 @@
   border-left: 3px solid var(--color-accent);
   background: rgba(27, 45, 107, 0.05);
 }
+
+.kurs-band {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1.2rem 2rem;
+  padding: 1.8rem;
+  border: 1px solid var(--color-border);
+  border-radius: 20px;
+  background: var(--color-white);
+}
+
+.kurs-band h2 {
+  margin-bottom: 0.4rem;
+  font-size: 1.5rem;
+}
+
+h1.kurs-titel {
+  max-width: none;
+  font-size: clamp(2rem, 4.5vw, 3.15rem);
+}
