@@ -77,3 +77,7 @@
   max-width: 70ch;
   margin-bottom: 1.4rem;
 }
+
+.termin-card[id] {
+  scroll-margin-top: 110px;
+}
