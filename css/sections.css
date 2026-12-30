@@ -357,22 +357,6 @@
   padding-top: 1.2rem;
 }
 
-.kurs-gutscheine {
-  margin-top: 1.5rem;
-  padding: 1.6rem;
-  border: 1px solid var(--color-border);
-  border-radius: 20px;
-  background: var(--color-white);
-}
-
-.kurs-gutscheine h3 {
-  margin-bottom: 0.5rem;
-}
-
-.kurs-gutscheine .actions {
-  margin-top: 1.1rem;
-}
-
 .kurs-card .kurs-zusatz {
   margin-top: 0.8rem;
   padding: 0.8rem 1rem;
