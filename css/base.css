@@ -204,3 +204,14 @@ p {
 .section-spacer {
   margin-top: 1.25rem;
 }
+
+.btn-navy {
+  color: #fff;
+  background: var(--color-primary);
+}
+
+.btn-navy:hover,
+.btn-navy:focus-visible {
+  color: #fff;
+  filter: brightness(1.2);
+}
