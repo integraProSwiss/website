@@ -363,3 +363,9 @@
   border-left: 3px solid var(--color-accent);
   background: rgba(27, 45, 107, 0.05);
 }
+
+.legal-page h1,
+.legal-page h2 {
+  hyphens: auto;
+  overflow-wrap: anywhere;
+}
