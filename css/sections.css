@@ -157,6 +157,10 @@
   margin-bottom: 0.7rem;
 }
 
+.solution-card p + p {
+  margin-top: 0.8rem;
+}
+
 .value-list,
 .process-list {
   display: grid;
